@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day Zoha ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(#ffb6c1, #ffc0cb);
+      text-align: center;
+      color: #7a0026;
+    }
+
+    .container {
+      padding: 30px 20px;
+    }
+
+    h1 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-weight: normal;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 20px;
+      padding: 25px;
+      margin: 20px auto;
+      max-width: 500px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    .rose {
+      font-size: 50px;
+      animation: float 2s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="rose">🌹</div>
+    <h1>Happy Rose Day</h1>
+    <h2>My Zoha ❤️</h2>
+
+    <div class="card">
+      <p>
+        Zoha, just like a rose, you entered my life softly and made everything beautiful.
+        From our <b>first unexpected kiss in the auto</b> to our <b>first bike ride</b>,
+        every moment with you is engraved in my heart.
+      </p>
+
+      <p>
+        The way you <b>haath se khilaati ho</b> feels like pure love,
+        and the way you care for me — <b>beti jaisa pyaar</b> —
+        makes me feel safe, valued, and deeply loved.
+      </p>
+
+      <p>
+        Even our <b>first time hotel jaana</b>, with all the nervous laughs and shy smiles,
+        became special because it was with you.
+      </p>
+
+      <p>
+        You are my rose — delicate, strong, and irreplaceable.
+      </p>
+
+      <p><b>Forever yours,<br>Tanmay ❤️</b></p>
+    </div>
+
+    <footer>
+      Made with love for Zoha 🌹
+    </footer>
+  </div>
+</body>
+</html>
